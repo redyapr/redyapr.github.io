@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found, Redy Apriyadi</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#041a2a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script>
+  // One 404 serves the whole site: /id/ is Indonesian, elsewhere the browser decides.
+  // Without JavaScript both languages show.
+  (function () {
+    var id = /^\/id(\/|$)/.test(location.pathname) || /^(id|in)\b/i.test(navigator.language || '');
+    document.documentElement.lang = id ? 'id' : 'en';
+    document.documentElement.className = 'one';
+    if (id) document.title = 'Halaman tidak ditemukan, Redy Apriyadi';
+  })();
+</script>
+</head>
+<body class="lost">
+<main>
+  <div lang="en">
+    <h1>Nothing at this depth.</h1>
+    <p>This page doesn’t exist. <a href="/">Go back up</a></p>
+  </div>
+  <div lang="id">
+    <h1>Tidak ada apa-apa di kedalaman ini.</h1>
+    <p>Halaman ini tidak ada. <a href="/id/">Kembali ke atas</a></p>
+  </div>
+</main>
+</body>
+</html>
