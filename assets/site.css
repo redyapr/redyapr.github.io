@@ -99,6 +99,15 @@ p{text-wrap:pretty}
 .systems div{grid-column:span 5}
 .systems div:nth-child(odd){grid-column:1/6}
 .systems div:nth-child(even){grid-column:7/12;margin-top:clamp(0px,9vh,100px)}
+.art{display:block;width:100%;max-width:520px;height:auto;margin-bottom:clamp(28px,4vh,44px);overflow:visible;fill:none;stroke:#d3efea;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.art .d{stroke:#6fa3ab;stroke-width:1.4}
+.art .f{fill:#0a2736}
+.art .g{stroke:#63e6d4;stroke-width:2}
+.art .s{fill:#63e6d4;stroke:none}
+.art .o{fill:var(--buoy);stroke:none} /* a person approves */
+.art .p{stroke:var(--ink);stroke-width:2.2}
+.art .k{stroke:#63e6d4;stroke-width:2.4;stroke-dasharray:14 186;stroke-dashoffset:14;animation:pulse 4.5s linear infinite}
+@keyframes pulse{to{stroke-dashoffset:-186}}
 .systems h3{font-size:clamp(1.6rem,2.9vw,3.3rem);margin-bottom:.6em;text-wrap:balance}
 .systems p{max-width:44ch}
 
@@ -109,7 +118,6 @@ p{text-wrap:pretty}
 .year{font:600 clamp(2rem,4.4vw,5rem)/.9 "Mona Display",sans-serif;font-stretch:75%;letter-spacing:-.02em;color:#7fb4b8}
 .career h3{font-size:clamp(1.4rem,2.2vw,2.5rem);text-wrap:balance}
 .at{margin-top:.4em;color:#a9cfd0}
-.edu{margin-top:2.4em;color:#a9cfd0}
 
 .stop{min-height:100vh;padding-block:18vh 30vh;background:linear-gradient(var(--abyss),var(--blue) 30%,var(--teal));font-stretch:108%}
 .stop h2{font-stretch:108%;max-width:12ch}
@@ -178,6 +186,7 @@ footer a,footer p{display:inline-flex;align-items:center;min-height:44px}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *{transition:none!important}
+  .art .k{display:none}
 }
 
 /* 404 */
