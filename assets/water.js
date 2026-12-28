@@ -18,7 +18,7 @@
     lineEnd = y('footer') - end;
     cross = end - H;
     turn = y('#stop') - H * 1.3;
-    plan = [[0, 0], [lineDoc, 0], [lineDoc + H, METRES], [y('#work') + H, 14], [y('#inside'), 21],
+    plan = [[0, 0], [lineDoc, 0], [lineDoc + H, METRES], [y('#work') + H, 14],
       [y('#career'), 27], [turn, DEEPEST], [y('#stop') - H * .1, 5], [cross - H * .1, 5], [cross + H * .12, 0], [end, 0]];
     for (let i = 1; i < plan.length; i++) plan[i][0] = Math.max(plan[i][0], plan[i - 1][0] + 1);
   };
